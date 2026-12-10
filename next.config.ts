@@ -1,7 +1,5 @@
 import type { NextConfig } from "next";
-
 const nextConfig: NextConfig = {
-  /* config options here */
+ async rewrites() { return { beforeFiles: [{ source: "/", destination: "/nocturno.html" }], afterFiles: [], fallback: [] }; }
 };
-
 export default nextConfig;
